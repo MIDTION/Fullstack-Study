@@ -1,12 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cantact</title>
 </head>
+
 <body>
-    <h1>Contact</h1>
-    <a href ="index.html">Home</a>
+    <header>
+        <center>
+            <nav>
+                <h1>Contact</h1>
+                <a href="My_history.html">กลับหน้าหลัก</a>
+            </nav>
+        </center>
+    </header>
+    <hr>
+    <main>
+        <center>
+            <section>
+                <h2>ประวัติของคุณ</h2>
+            </section>
+        </center>
+        <form>
+            <center>
+                <section>
+                    <label>
+                        ชื่อ-นามสกุล
+                        <input name="username" type="text" placeholder="สมชาย น่ากลัว" required />
+                    </label>
+                    <label>
+                        ชื่อเล่น
+                        <input name="nickname" type="text" placeholder="สมชาย" required />
+                    </label>
+                </section>
+                <br>
+                <section>
+                    <label>
+                        อีเมล
+                        <input name="email" type="email" placeholder="somsai@gmail.com" required />
+                    </label>
+                    <label>
+                        เพศ
+                        <select name="gender">
+                            <option selected>โปรดเลือกเพศของคุณ</option>
+                            <option value="M">ชาย</option>
+                            <option value="F">หญิง</option>
+                            <option value="O">อื่นๆ</option>
+                        </select>
+                    </label>
+                </section>
+                <section>
+                    <h2>ระดับความชื่นชอบกับการแนะนำตัวของผม</h2>
+                    <label>
+                        <input type="checkbox" /> ต่ำ
+                        <input type="checkbox" /> กลาง
+                        <input type="checkbox" /> สูง
+                        <input type="checkbox" /> สูงมาก
+                    </label>
+                </section>
+                <br>
+                <hr>
+                <section>
+                    <h2>คำแนะนำ</h2>
+                    <label>
+                        <textarea type="commet" placeholder="ใส่คำแนะนำ" rows="5" cols="50"></textarea>
+                    </label>
+                </section>
+                <br>
+                <section>
+                    <label>
+                        <input type="checkbox" required>
+                        ยอมรับว่าข้อมูลนี้เปิดเผยได้
+                    </label>
+                    <label>
+                        <button type="submit">ยืนยัน</button>
+                    </label>
+                </section>
+            </center>
+        </form>
+    </main>
 </body>
+
 </html>
